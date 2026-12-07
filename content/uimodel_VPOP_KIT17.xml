@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<WebUIModel csempeMod="MENU" id="VPOP_KIT17" info="Az Európai Unió és az ENSZ Biztonsági Tanácsa által elrendelt pénzügyi és vagyoni korlátozó intézkedések végrehajtásáról szóló 2017. évi LII. törvényben meghatározott kötelezettség végrehajtása érdekében" mainDocumentId="VPOP_KIT17" major="1" minor="10" mukodesiMod="NORMAL" name="VPOP_KIT17" templateType="single" tipus="ADATSZOLGALTATAS" webDefaultLength="4" webInfo="Az Európai Unió és az ENSZ Biztonsági Tanácsa által elrendelt pénzügyi és vagyoni korlátozó intézkedések végrehajtásáról szóló 2017. évi LII. törvényben meghatározott kötelezettség végrehajtása érdekében" webName="VPOP_KIT17" webOnell="false">
+<WebUIModel csempeMod="MENU" id="VPOP_KIT17" info="Az Európai Unió és az ENSZ Biztonsági Tanácsa által elrendelt pénzügyi és vagyoni korlátozó intézkedések végrehajtásáról szóló 2017. évi LII. törvényben meghatározott kötelezettség végrehajtása érdekében" mainDocumentId="VPOP_KIT17" major="1" minor="11" mukodesiMod="NORMAL" name="VPOP_KIT17" templateType="single" tipus="ADATSZOLGALTATAS" webDefaultLength="4" webInfo="Az Európai Unió és az ENSZ Biztonsági Tanácsa által elrendelt pénzügyi és vagyoni korlátozó intézkedések végrehajtásáról szóló 2017. évi LII. törvényben meghatározott kötelezettség végrehajtása érdekében" webName="VPOP_KIT17" webOnell="false">
     <Form id="VPOP_KIT17" name="VPOP_KIT17" webDefaultLength="4" webInfo="Az Európai Unió és az ENSZ Biztonsági Tanácsa által elrendelt pénzügyi és vagyoni korlátozó intézkedések végrehajtásáról szóló 2017. évi LII. törvényben meghatározott kötelezettség végrehajtása érdekében" webName="VPOP_KIT17">
         <Assistants>
             <AssistantItem id="ROOT_ASSISTANTITEM" leaf="false" name="Mezők hozzáadása" pos="0"/>
@@ -2017,40 +2017,40 @@
             <Msg>Ha az Ügyféltípus  "Jogi személy" vagy  "Jogi személyiséggel nem rendelkező szervezet", akkor engedélyezett a kitöltés! (Hibakód=&lt;498&gt;)</Msg>
         </Message>
         <Message id="4" msgLevel="fatalerror">
-            <CalcId>101000</CalcId>
-            <CalcId>101001</CalcId>
-            <CalcId>101002</CalcId>
-            <CalcId>101003</CalcId>
+            <CalcId>100001</CalcId>
+            <CalcId>100002</CalcId>
+            <CalcId>100003</CalcId>
+            <CalcId>100004</CalcId>
             <Msg>Az Azonosító okmány megkezdett sorát végig ki kell tölteni! (Hibakód=&lt;334&gt;)</Msg>
         </Message>
         <Message id="5" msgLevel="fatalerror">
-            <CalcId>101004</CalcId>
-            <CalcId>101005</CalcId>
-            <CalcId>101006</CalcId>
-            <CalcId>101007</CalcId>
+            <CalcId>100005</CalcId>
+            <CalcId>100006</CalcId>
+            <CalcId>100007</CalcId>
+            <CalcId>100008</CalcId>
             <Msg>Az Azonosító okmány megkezdett sorát végig ki kell tölteni! (Hibakód=&lt;335&gt;)</Msg>
         </Message>
         <Message id="6" msgLevel="fatalerror">
-            <CalcId>101008</CalcId>
-            <CalcId>101009</CalcId>
-            <CalcId>101010</CalcId>
-            <CalcId>101011</CalcId>
+            <CalcId>100009</CalcId>
+            <CalcId>100010</CalcId>
+            <CalcId>100011</CalcId>
+            <CalcId>100012</CalcId>
             <Msg>Az adott számlára vonatkozóan a számlaszám, a devizanem és a keltezés dátuma kötelezően kitöltendő! (Hibakód=&lt;387&gt;)</Msg>
         </Message>
         <Message id="7" msgLevel="fatalerror">
-            <CalcId>101012</CalcId>
-            <CalcId>101013</CalcId>
+            <CalcId>100013</CalcId>
+            <CalcId>100014</CalcId>
             <Msg>[Ügyfél lap] Az Azonosító okmány megkezdett sorát végig ki kell tölteni! (Hibakód=&lt;32&gt;)</Msg>
         </Message>
         <Message id="8" msgLevel="fatalerror">
-            <CalcId>101014</CalcId>
-            <CalcId>101015</CalcId>
+            <CalcId>100015</CalcId>
+            <CalcId>100016</CalcId>
             <Msg>Az Azonosító okmány megkezdett sorát végig ki kell tölteni! (Hibakód=&lt;271&gt;)</Msg>
         </Message>
         <Message id="9" msgLevel="error">
-            <CalcId>101016</CalcId>
-            <CalcId>100002</CalcId>
-            <CalcId>100003</CalcId>
+            <CalcId>100017</CalcId>
+            <CalcId>100018</CalcId>
+            <CalcId>100019</CalcId>
             <Msg>[Nyomtatvány] Verziokontroll=1</Msg>
         </Message>
         <Message id="10" msgLevel="warning">
